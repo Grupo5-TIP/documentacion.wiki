@@ -7,7 +7,7 @@ La entrega del sprint 1, se basa fundamentalmente en los casos de uso del cajero
 Los casos de uso del cajero son:
 
 ## Casos de uso
-<img src="https://i.imgur.com/XpFSaTj.png" width="720" height="600" alt="Casos de uso">
+<img src="https://i.imgur.com/XpFSaTj.png" width="720" height="900" alt="Casos de uso">
 
 
 ***
