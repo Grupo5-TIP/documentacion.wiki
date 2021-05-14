@@ -25,3 +25,19 @@ Los casos de uso del cajero son:
 
 ***
 
+##Diagrama de arquitectura
+
+- El siguiente diagrama de arquitectura se encuentra basado en el caso de uso de poder ver el plano de las mesas.
+
+<img src="https://i.imgur.com/rTLjKLT.png" width="1000" height="500" alt="Caso de uso plano">
+
+###Frontend:
+* Vista Tables.jsx : Se encarga de visualizar el plano de las mesas desde el frontend.
+* Componente Table : Visualiza cada mesa individualmente mostrando el id el estado.
+* Servicio TableService: Realiza la conexión mediante axios, hacia el backend para traer las mesas del sistema.
+
+###Backend:
+* OrderTableController: Se encarga de exponer los métodos http para poder recuperar todas las mesas.
+* OrderTableService: Realiza la parte lógica de el pedido de las mesas. 
+* OrderTableRepository: Realiza la conexión con la base de datos y genera los objetos necesarios para devolver las mesas.
+* OrderTable: Es la representación a nivel modelo de una mesa, la cual tiene como valores un estado, una posición en expresada en coordenadas xy, y un tamaño.
