@@ -41,3 +41,7 @@ Los casos de uso del cajero son:
 * OrderTableService: Realiza la parte lógica de el pedido de las mesas. 
 * OrderTableRepository: Realiza la conexión con la base de datos y genera los objetos necesarios para devolver las mesas.
 * OrderTable: Es la representación a nivel modelo de una mesa, la cual tiene como valores un estado, una posición en expresada en coordenadas xy, y un tamaño.
+
+### Diagrama de clases UML: 
+
+<img src="https://i.imgur.com/3PFknI4.png" width="1000" height="500" alt="Caso de uso plano">
