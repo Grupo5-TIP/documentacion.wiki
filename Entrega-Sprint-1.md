@@ -29,7 +29,7 @@ Los casos de uso del cajero son:
 
 - El siguiente diagrama de arquitectura se encuentra basado en el caso de uso de poder ver el plano de las mesas.
 
-<img src="https://i.imgur.com/rTLjKLT.png" width="1000" height="500" alt="Caso de uso plano">
+<img src="https://i.imgur.com/i9NZyYg.png" width="1000" height="500" alt="Caso de uso plano">
 
 ### Frontend:
 * Vista Tables.jsx : Se encarga de visualizar el plano de las mesas desde el frontend.
