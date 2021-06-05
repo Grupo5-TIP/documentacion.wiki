@@ -38,7 +38,7 @@ Los casos de uso del cajero son:
 
 ### Backend:
 * OrderTableController: Se encarga de exponer los métodos http para poder recuperar todas las mesas.
-* OrderTableService: Realiza la parte lógica de el pedido de las mesas. 
+* OrderTableService: Realiza la parte lógica del pedido de las mesas. Es decir, se encarga de poder recuperar todas las mesas, guardar una nueva orden, ordenar los items de una mesa sin repetidos.
 * OrderTableRepository: Realiza la conexión con la base de datos y genera los objetos necesarios para devolver las mesas.
 * OrderTable: Es la representación a nivel modelo de una mesa, la cual tiene como valores un estado, una posición en expresada en coordenadas xy, y un tamaño.
 
